@@ -59,7 +59,7 @@ color = "rgba(255, 255, 255, 0.52)"
 color = "rgba(255, 255, 255, 0.9)"
 
 [visuals.avatar]
-image_path = "../images.jpg"
+image_path = "~/.config/veila/images.jpg"
 size = 150
 background_color = "rgba(255, 255, 255, 0.04)"
 placeholder_padding = 28
