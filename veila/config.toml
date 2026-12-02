@@ -1,4 +1,4 @@
-include = ["~/.config/veila/themes/berserk.toml"]
+include = ["/home/ratjerky/.config/veila/themes/berserk.toml"]
 [background]
 mode = "file"
 path = "/home/ratjerky/nixdots/hosts/berserk.png"
