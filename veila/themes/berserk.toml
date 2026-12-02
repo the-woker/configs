@@ -50,18 +50,18 @@ rejected_color = "rgba(255, 213, 213, 0.98)"
 pending_color = "rgba(236, 236, 236, 0.88)"
 
 [visuals.eye]
-color = "rgba(255, 255, 255, 0.72)"
+color = "#000000"
 
 [visuals.caps_lock]
-color = "rgba(255, 255, 255, 0.52)"
+color = "#000000"
 
 [visuals.placeholder]
-color = "rgba(255, 255, 255, 0.9)"
+color = "#000000"
 
 [visuals.avatar]
 image_path = "/home/ratjerky/.config/veila/images.jpg"
 size = 150
-background_color = "rgba(255, 255, 255, 0.04)"
+background_color = "#000000"
 placeholder_padding = 28
 halign = "center"
 valign = "center"
@@ -72,7 +72,7 @@ y = -120
 enabled = true
 font_family = "Google Sans Flex"
 font_weight = 400
-color = "rgba(255, 255, 255, 0.84)"
+color = "#000000"
 font_size = 28
 halign = "center"
 valign = "center"
