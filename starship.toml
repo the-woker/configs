@@ -3,15 +3,6 @@
 palette = "custom"
 
 format = """
-[palettes.custom]
-lblue = "#769ff0"
-lgray = "#a3aed2"
-dgray = "#394260"
-black = "#212736"
-matte = "#1d2230"
-white = "#e3e5e5"
-muted = "#a0a9cb"
-ink = "#090c0c"
 
 [░▒▓](lgray)\
 $os\
@@ -30,6 +21,16 @@ $php\
 $time\
 [ ](fg:matte)\
 $character"""
+
+[palettes.custom]
+lblue = "#769ff0"
+lgray = "#a3aed2"
+dgray = "#394260"
+black = "#212736"
+matte = "#1d2230"
+white = "#e3e5e5"
+muted = "#a0a9cb"
+ink = "#090c0c"
 
 [directory]
 style = "fg:white bg:lblue"
