@@ -9,22 +9,23 @@ format = """
 $os\
 $username\
 $hostname\
-[ ](fg:color_bg1 bg:color_bg2)\
+[](fg:color_bg1 bg:color_bg2)\
 $directory\
-[ ](fg:color_bg2 bg:color_bg3)\
+[](fg:color_bg2 bg:color_bg3)\
 $git_branch\
 $git_status\
-[ ](fg:color_bg3 bg:color_bg4)\
+[](fg:color_bg3 bg:color_bg4)\
 $c\
 $cpp\
 $dotnet\
 $java\
 $kotlin\
 $nodejs\
-[ ](fg:color_bg4 bg:color_bg5)\
-[ ](fg:color_bg5)\
+[](fg:color_bg4 bg:color_bg5)\
+[](fg:color_bg5) \
 $character\
 """
+
 
 palette = "Ashen"
 
