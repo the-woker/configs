@@ -28,7 +28,7 @@ $php\
 [](fg:black bg:matte)\
 $time\
 [ ](fg:matte)\
-\n$character"""
+$character"""
 
 [directory]
 style = "fg:white bg:lblue"
