@@ -1,6 +1,8 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 palette = "custom"
+
+format = """
 [palettes.custom]
 lblue = "#769ff0"
 lgray = "#a3aed2"
@@ -11,7 +13,6 @@ white = "#e3e5e5"
 muted = "#a0a9cb"
 ink = "#090c0c"
 
-format = """
 [░▒▓](lgray)\
 $os\
 [](bg:lblue fg:lgray)\
