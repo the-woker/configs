@@ -7,6 +7,9 @@ lgray = "#a3aed2"
 dgray = "#394260"
 black = "#212736"
 matte = "#1d2230"
+white = "#e3e5e5"
+muted = "#a0a9cb"
+ink = "#090c0c"
 
 format = """
 [░▒▓](lgray)\
@@ -28,13 +31,13 @@ $time\
 \n$character"""
 
 [directory]
-style = "fg:#e3e5e5 bg:lblue"
+style = "fg:white bg:lblue"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
 
 [directory.substitutions]
-"Documents" = "󰈙 "
+"Documents" = "   "
 "Downloads" = " "
 "Music" = " "
 "Pictures" = " "
@@ -84,36 +87,36 @@ format = '[[ $symbol ($version) ](fg:lblue bg:black)]($style)'
 
 [time]
 disabled = false
-time_format = "%R"                                    # Hour:Minute Format
+time_format = "%R"                                  # Hour:Minute Format
 style = "bg:matte"
-format = '[[  $time ](fg:#a0a9cb bg:matte)]($style)'
+format = '[[  $time ](fg:muted bg:matte)]($style)'
 
 [os]
-style = "bg:lgray fg:#090c0c"
+style = "bg:lgray fg:ink"
 format = "[ $symbol ]($style)"
 disabled = false
 
 [os.symbols]
-Windows = "󰍲"
-Ubuntu = "󰕈"
+Windows = "  "
+Ubuntu = "  "
 SUSE = ""
-Raspbian = "󰐿"
-Mint = "󰣭"
-Macos = "󰀵"
+Raspbian = "  "
+Mint = "  "
+Macos = "  "
 Manjaro = ""
-Linux = "󰌽"
-Gentoo = "󰣨"
-Fedora = "󰣛"
+Linux = "  "
+Gentoo = "  "
+Fedora = "  "
 Alpine = ""
 Amazon = ""
 Android = ""
 AOSC = ""
-Arch = "󰣇"
-Artix = "󰣇"
+Arch = "  "
+Artix = "  "
 EndeavourOS = ""
 CentOS = ""
-Debian = "󰣚"
-Redhat = "󱄛"
-RedHatEnterprise = "󱄛"
+Debian = "  "
+Redhat = "  "
+RedHatEnterprise = "  "
 NixOS = " "
 Pop = ""
