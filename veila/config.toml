@@ -1,4 +1,4 @@
 include = ["/home/ratjerky/.config/veila/themes/berserk.toml"]
 [background]
 mode = "file"
-path = "/home/ratjerky/nixdots/hosts/berserk.png"
+path = "/home/ratjerky/nixdots/hosts/goku2.jpg"
